@@ -1,0 +1,73 @@
+================================================================
+BLOW ANTICHEAT - SITE PE NETLIFY (site + licente, gratis)
+================================================================
+
+Ce e in folderul asta:
+  www/                     -> site-ul si panoul (fisiere statice)
+  netlify/functions/api.js -> backend: licente semnate + panou + raportari
+  netlify.toml             -> rutarea /api/* catre functie
+  package.json             -> dependinta @netlify/blobs (stocarea datelor)
+  CHEIE_PRIVATA_pune-in-Netlify.txt -> cheia de semnare (DOAR pt env var)
+
+----------------------------------------------------------------
+PASUL 1 - Urca pe Netlify
+----------------------------------------------------------------
+Varianta usoara (drag & drop NU merge cu functii) -> foloseste Git sau CLI:
+
+  A) Prin GitHub (recomandat):
+     - pune folderul asta intr-un repo GitHub (FARA fisierul cheii!);
+       .gitignore deja exclude cheia si node_modules.
+     - pe netlify.com: Add new site -> Import from Git -> alege repo-ul.
+     - Build command: (lasa gol)   Publish directory: www
+       Functions directory: netlify/functions   (de obicei detectate singure)
+
+  B) Prin Netlify CLI (fara GitHub):
+     - instaleaza: npm i -g netlify-cli
+     - in folderul asta:  netlify deploy --build --prod
+
+----------------------------------------------------------------
+PASUL 2 - Pune cele doua variabile de mediu (Site settings -> Environment variables)
+----------------------------------------------------------------
+  BLOW_PRIVATE_KEY = (tot textul din CHEIE_PRIVATA_pune-in-Netlify.txt,
+                      inclusiv liniile -----BEGIN/END PRIVATE KEY-----)
+  BLOW_ADMIN_TOKEN = eb4a806aa9da992ea3b332ae1c257948929e1cbdb6cd1c5d
+       (asta e tokenul tau de admin pentru panou; schimba-l daca vrei)
+
+  Dupa ce le pui, apasa "Deploy" / "Clear cache and redeploy".
+
+----------------------------------------------------------------
+PASUL 3 - Activeaza stocarea (Netlify Blobs)
+----------------------------------------------------------------
+  Blobs e inclus automat pe Netlify. Nu trebuie nimic in plus.
+  Acolo se salveaza baza de date a panoului (chei, licente) si raportarile.
+
+----------------------------------------------------------------
+PASUL 4 - Leaga panoul de server (o singura data, in browser)
+----------------------------------------------------------------
+  - deschide  https://NUMELE-TAU.netlify.app/panel
+  - intra ca owner (kapy0022)
+  - deschide consola browserului (F12 -> Console) si scrie:
+        localStorage.setItem('blowac-token','eb4a806aa9da992ea3b332ae1c257948929e1cbdb6cd1c5d')
+    (acelasi token ca BLOW_ADMIN_TOKEN de mai sus)
+  - reincarca pagina. Acum cheile pe care le generezi se salveaza pe server
+    si licentele pot fi verificate de serverele FiveM.
+  Fara acest token, panoul merge doar local (nu salveaza pe server).
+
+----------------------------------------------------------------
+PASUL 5 - Pointeaza resursa kapy_ac catre site
+----------------------------------------------------------------
+  In kapy_ac/server/config.lua schimba:
+        licenseApi = 'https://NUMELE-TAU.netlify.app'
+  (fara / la final). Apoi restart kapy_ac. In consola trebuie sa apara
+  "Licenta BLOW valida". Verificare rapida in browser:
+        https://NUMELE-TAU.netlify.app/api/license?key=BLOW-XXXX-XXXX-XXXX&nonce=test
+  Trebuie sa primesti un JSON cu "sig".
+
+----------------------------------------------------------------
+IMPORTANT
+----------------------------------------------------------------
+  - NU urca niciodata cheia privata pe GitHub sau in www/. Doar ca env var.
+  - /api/db (baza panoului) e protejat cu BLOW_ADMIN_TOKEN - doar tu, cu
+    tokenul, poti citi/scrie cheile. Clientii nu pot.
+  - Daca schimbi cheia privata, trebuie sa regenerez si cheia publica din
+    resursa (altfel licentele nu mai sunt acceptate). Spune-mi daca vrei.

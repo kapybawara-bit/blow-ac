@@ -1,0 +1,16 @@
+# BLOW ANTICHEAT - configurare Netlify
+[build]
+  publish = "www"
+  functions = "netlify/functions"
+
+# Toate /api/* merg la functia serverless (licente + panou + raportari)
+[[redirects]]
+  from = "/api/*"
+  to = "/.netlify/functions/api/:splat"
+  status = 200
+
+# /panel -> panel.html
+[[redirects]]
+  from = "/panel"
+  to = "/panel.html"
+  status = 200

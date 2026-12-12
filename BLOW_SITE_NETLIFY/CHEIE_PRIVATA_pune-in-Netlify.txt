@@ -1,0 +1,42 @@
+==============================================================
+ CHEIA PRIVATA BLOW - SECRETA!
+==============================================================
+
+NU urca acest fisier nicaieri public si NU-l pune in www/.
+Il folosesti O SINGURA DATA: copiezi tot textul de mai jos
+(inclusiv liniile BEGIN/END) si il pui in Netlify ca variabila
+de mediu BLOW_PRIVATE_KEY (vezi CITESTE_NETLIFY.txt).
+
+Daca cineva obtine aceasta cheie, poate genera licente valide.
+Pastreaz-o ca pe o parola. Fa-i un backup intr-un loc sigur.
+
+----- BLOW_PRIVATE_KEY (copiaza de aici) -----
+-----BEGIN PRIVATE KEY-----
+MIIEvgIBADANBgkqhkiG9w0BAQEFAASCBKgwggSkAgEAAoIBAQDNpSMaqxQ08wvg
+CQoTq84Qj5mEASE1zMgaS6PxQAEcqRpjk0bkJEAeQOhVeg6m8I1qtV1R9qPHzcJv
+wmnXLx3SdvuIx3tCKh47gASWfG3KD5X+9lLulk3XPGYD8czDXzWN9Ikr/eTeh9/v
+UQiTvpw+t5YA59StUfOf5ps3zmaHYk76+bjStR9QPk4LUDlgpIQjUhx2lAp/LYDo
+CmYhczXJWCRFIW9Zeha6+ROyZsmDAkWJ3OHgQTYsdGW0olLtOjNXhFyXJ9G5ZiLf
+PVHd5xiBbKVpYfrLE3ZiDnMdULvFSI+W9qfd9ZJlJGvBmE8VflXDAGTYn1boa3Z1
+BXmD4eH7AgMBAAECggEAFg0+7hgpquKOg8VUYExMZOLmhQzooRqcMT2qjy8xhKpE
+MH4AMcIKt3PMYNty1hyg0trZ7p/HwPWOg798QV1FvGY9ONXzS2K1f+SNbrmvEuYy
+9naMPsC9XiGVlZdd7Ba56RwE2EPPQWbz8My8DQ55NhHSXbcpIODTLXK5cvWIxxGR
+UDyI345J2DZpGCZJRKJud6ER7GQjukAuXZ1+9N6PVApq/mc+/UeTc4h453D20LQ/
+4tEpCEnNgL2nnPV44kt/Km/kg04QwC7r0aJJGax+pchzmHEDEZHVkTJkiFvxbgqM
+XfXsVs6ESHLOFHYxZIFjZSELyMyMhVaoP1KNgW+GeQKBgQD4jCSIIoe+DCFCYWU/
+SGFEdg0XADdp4DRZaFd6+Cf9qhwnfLLVWIAuM6BlVtFAa+MKxSc+L2VCNIigUcyJ
+RXCCEKcTDsfJyRkhsTIg7Av2e5h/8GClGV1nQGHWUYChZBdBRr07eEGR22eL0XLt
+z7ga7hStR6f+yGO+7s13oVH0ZQKBgQDTz6y0AYBxuaS26b/LkVJyihwUvr2qdE7S
+RBizSuXGEe922H/8yb5lSeudDs/e7OyryciM/gr204+GGfPrQAEbLIA9v0+Zps1Z
+wE7rZOJlALNx7PfVN7gbMBnbK0KBTMgpUisud+K8Oca9T2TUaygpnn6F2TOrKNbP
+ViEyqWsm3wKBgQCFd/RSKoDMXIUruVN+ZSbedapX1KTtNRnHfVGk1kfbXxMZXUxH
+ZuwGY3DZmoJp3sWgTfjh2t+8aquHtAVrHZ/qKHkfscs1n8jgH+B0b22JIhvlcDbl
+0bYnsRoY1dGGWVJnmk4Z9lz3r2NuYL4f2HDb/UebOaSMHB38NQ6fFEEHRQKBgEA7
+QCIuOmdCZsLZS8JNxXTakP1xgk7IioaVA/CLC/buxXGC4f0kqMpKilrMfRkbPAI0
+ZM7s0yJasbF2+VMjy7IT4qfW9iqgPLG08bnMlCMQ/VnVBKryBLCp+41NJxPS1vhA
+5Ltou6dc1fnes7L+8+T7HV81qMeE0O97LQISAl59AoGBAPZhob964h95lIkqvCNs
+Sb9EN+Tu9XzNQyPpjKz+YwqzYAAGU2vOwwpwheTiZy6fYtvfxZWBMFa19snPuRgz
+su6urFv0SnsQxRBRUCUCfKICqTt1AvmIS+tBiSH2gZnZqNHjecFZduPIo4T6SYB0
+1mfYCUoNWO8XA4tEjixotvEH
+-----END PRIVATE KEY-----
+----- pana aici -----
