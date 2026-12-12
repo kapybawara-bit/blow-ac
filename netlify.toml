@@ -1,0 +1,19 @@
+# The site lives in the BLOW_SITE_NETLIFY folder: plain static files in www/
+# plus one Netlify Function (netlify/functions/api.js). There is no build step;
+# Netlify only installs the npm dependency (@netlify/blobs) for the function.
+[build]
+  base = "BLOW_SITE_NETLIFY"
+  publish = "www"
+  functions = "netlify/functions"
+
+# All /api/* requests go to the serverless function (licenses, panel, reports)
+[[redirects]]
+  from = "/api/*"
+  to = "/.netlify/functions/api/:splat"
+  status = 200
+
+# /panel -> panel.html
+[[redirects]]
+  from = "/panel"
+  to = "/panel.html"
+  status = 200
